@@ -1,0 +1,203 @@
+{
+  "harness": {
+    "name": "poolcore-qa",
+    "version": "1.0.0",
+    "node": "v24.22.0",
+    "platform": "win32",
+    "arch": "x64",
+    "command": "C:\\Program Files\\nodejs\\node.exe C:\\Users\\yaochen\\Desktop\\池核\\tools\\qa.mjs --report=tools/qa-report-baseline.json",
+    "cwd": "C:\\Users\\yaochen\\Desktop\\池核"
+  },
+  "timestamp": "2026-10-31T03:00:20.993Z",
+  "finishedAt": "2026-10-31T03:00:22.078Z",
+  "durationMs": 1085,
+  "build": {
+    "start": {
+      "indexHtml": {
+        "name": "index.html",
+        "size": 66925,
+        "mtime": "2026-10-31T02:30:34.165Z",
+        "sha256": "0dfcff4675b33d12f58653b8f1e522c0ef2cf4e5c620da34efdeb213d49f45a4"
+      },
+      "serverJs": {
+        "name": "server.js",
+        "size": 12985,
+        "mtime": "2026-10-31T02:59:30.252Z",
+        "sha256": "4740e9b570321fe229e20970249f32f8222350253bb0ea3783ba7aa69c623e1f"
+      },
+      "threeModule": {
+        "name": "three.module.js",
+        "size": 1272972,
+        "mtime": "2026-10-31T00:18:02.927Z",
+        "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+      },
+      "indexV2": {
+        "name": "index.v2.html",
+        "size": 97615,
+        "mtime": "2026-10-31T02:59:18.806Z",
+        "sha256": "432f9d24ba335366adf17779f654aba63c6193cabc4fede7b1e1834ff0ffa20d"
+      }
+    },
+    "end": {
+      "indexHtml": {
+        "name": "index.html",
+        "size": 66925,
+        "mtime": "2026-10-31T02:30:34.165Z",
+        "sha256": "0dfcff4675b33d12f58653b8f1e522c0ef2cf4e5c620da34efdeb213d49f45a4"
+      },
+      "serverJs": {
+        "name": "server.js",
+        "size": 12985,
+        "mtime": "2026-10-31T02:59:30.252Z",
+        "sha256": "4740e9b570321fe229e20970249f32f8222350253bb0ea3783ba7aa69c623e1f"
+      },
+      "threeModule": {
+        "name": "three.module.js",
+        "size": 1272972,
+        "mtime": "2026-10-31T00:18:02.927Z",
+        "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+      },
+      "indexV2": {
+        "name": "index.v2.html",
+        "size": 97615,
+        "mtime": "2026-10-31T02:59:18.806Z",
+        "sha256": "432f9d24ba335366adf17779f654aba63c6193cabc4fede7b1e1834ff0ffa20d"
+      }
+    }
+  },
+  "runtime": {
+    "baseUrl": "http://127.0.0.1:8885",
+    "urlSource": "spawned",
+    "serverPort": 8885,
+    "debugPort": null,
+    "page": "/",
+    "simulation": null,
+    "chrome": null,
+    "flags": [
+      "--headless=new",
+      "--remote-debugging-port=9364",
+      "--user-data-dir=C:\\Users\\yaochen\\Desktop\\池核\\tools\\.qa-profile-23324",
+      "--no-first-run",
+      "--no-default-browser-check",
+      "--disable-background-networking",
+      "--disable-component-update",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--window-size=1280,720",
+      "--hide-scrollbars",
+      "--mute-audio",
+      "--disable-background-timer-throttling",
+      "--disable-renderer-backgrounding",
+      "--disable-backgrounding-occluded-windows"
+    ],
+    "gameUrl": "http://127.0.0.1:8885/"
+  },
+  "tests": [
+    {
+      "id": "load",
+      "name": "1. Load & render",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "start",
+      "name": "2. Start & controls",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "step",
+      "name": "3. Step exit (core)",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "ladder",
+      "name": "4. Ladder exit (core)",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "edge",
+      "name": "5. Edge climb",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "rings",
+      "name": "6. Ring collection (core)",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "door",
+      "name": "7. Exit door (core)",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "walk",
+      "name": "8. Walkability",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "mp",
+      "name": "9. Multiplayer (core)",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "perf",
+      "name": "11. Performance smoke",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "traverse",
+      "name": "12. Door traversal",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    },
+    {
+      "id": "console",
+      "name": "Console cleanliness",
+      "status": "SKIP",
+      "core": false,
+      "detail": "前序步骤失败，未执行"
+    }
+  ],
+  "warnings": [],
+  "errors": [
+    "fatal: TypeError: Cannot set properties of undefined (setting 'debugPort')\n    at launchChrome (file:///C:/Users/yaochen/Desktop/%E6%B1%A0%E6%A0%B8/tools/qa.mjs:474:27)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async main (file:///C:/Users/yaochen/Desktop/%E6%B1%A0%E6%A0%B8/tools/qa.mjs:743:21)\n    at async file:///C:/Users/yaochen/Desktop/%E6%B1%A0%E6%A0%B8/tools/qa.mjs:1388:18"
+  ],
+  "console": {
+    "warningCount": 0,
+    "warnings": [],
+    "errorCount": 0,
+    "errors": [],
+    "ignoredHeadlessNoise": []
+  },
+  "screenshots": [],
+  "summary": {
+    "pass": 0,
+    "fail": 0,
+    "skip": 12,
+    "warn": 0,
+    "coreTotal": 0,
+    "coreFailed": [],
+    "jsErrors": 0,
+    "exitCode": 1
+  }
+}
